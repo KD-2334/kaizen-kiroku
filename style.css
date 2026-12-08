@@ -20,8 +20,24 @@
 html { scroll-behavior: smooth; background-color: var(--bg-page); color: var(--text-main); }
 body { margin: 0; font-family: var(--font-body); font-size: 16px; line-height: 1.75; background-color: var(--bg-page); color: var(--text-main); -webkit-font-smoothing: antialiased; }
 img { max-width: 100%; height: auto; display: block; }
-a { color: var(--accent-deep); text-decoration: none; transition: color 0.18s ease, background-color 0.18s ease, transform 0.15s ease; }
+a { color: var(--accent-deep); text-decoration: none; overflow-wrap: anywhere; transition: color 0.18s ease, background-color 0.18s ease, transform 0.15s ease; }
 a:hover { color: var(--accent); text-decoration: underline; }
+
+.ib { display: inline-block; }
+
+.hero-title,
+.section-title,
+.showcase-title,
+.faq-q {
+  text-wrap: balance;
+}
+
+html[lang="ja"] .hero-title,
+html[lang="ja"] .section-title,
+html[lang="ja"] .showcase-title,
+html[lang="ja"] .faq-q {
+  word-break: auto-phrase;
+}
 
 .container { width: 100%; max-width: var(--max-width); margin: 0 auto; padding: 0 22px; }
 
@@ -66,7 +82,7 @@ a:hover { color: var(--accent); text-decoration: underline; }
 .section-title { font-size: clamp(1.4rem, 3vw, 1.85rem); font-weight: 800; line-height: 1.35; margin: 0 0 10px; color: var(--text-main); }
 .section-lead { color: var(--text-muted); margin: 0 0 36px; max-width: 720px; }
 
-/* Alternating Visual Feature Showcase (Takt Time Count Style) */
+/* Alternating Visual Feature Showcase */
 .showcase-list { display: flex; flex-direction: column; gap: 72px; }
 .showcase-row { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 48px; }
 .showcase-row.reverse .showcase-media { order: 2; }
