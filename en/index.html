@@ -7,7 +7,7 @@
   <meta name="description" content="Official website for Kaizen Record (改善記録) on iPhone and iPad. Record before-and-after workplace improvements with photos, videos, voice input, PDF reports, and comparison videos.">
   <link rel="icon" href="../images/icon/favicon.ico">
   <link rel="apple-touch-icon" href="../images/icon/apple-touch-icon.png">
-  <link rel="stylesheet" href="../style.css?v=3">
+  <link rel="stylesheet" href="../style.css?v=9">
 </head>
 <body>
   <header class="site-header">
@@ -42,8 +42,8 @@
             <li>iPhone &amp; iPad (iOS 17+)</li>
           </ul>
           <div class="hero-actions">
-            <a href="support.html" class="btn btn-primary">Support &amp; FAQ</a>
-            <a href="privacy.html" class="btn btn-outline">Privacy Policy</a>
+            <span class="btn btn-soon" aria-disabled="true">Coming soon on the App Store</span>
+            <a href="support.html" class="btn btn-outline">Support &amp; FAQ</a>
           </div>
         </div>
         <div class="hero-visual">
@@ -103,6 +103,17 @@
               <p class="showcase-sub">Choose your top-left PDF heading from the Kaizen Record logo, your company name, or custom text (up to 20 characters) in black, vermilion, blue, or green. All app features remain available even without purchasing.</p>
             </div>
           </div>
+
+          <div class="showcase-row">
+            <div class="showcase-media">
+              <img src="../images/screens/ipad-record.jpg" alt="Editing a Kaizen record on iPad" class="tablet-frame" loading="lazy">
+            </div>
+            <div class="showcase-text">
+              <span class="showcase-num">FEATURE 05</span>
+              <h3 class="showcase-title">Comfortable Editing on iPad's Large Display</h3>
+              <p class="showcase-body">Review and edit records comfortably on iPad as well as iPhone. With the same Apple Account, your one-time &quot;Remove ads and marks&quot; purchase works on both iPhone and iPad.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -151,8 +162,8 @@
             <div class="card-icon-wrap">
               <img src="../images/features/privacy-lock.svg" alt="" class="card-icon" aria-hidden="true">
             </div>
-            <h3>Local Storage &amp; Optional iCloud</h3>
-            <p>Data stays on your device, and syncs to your own iCloud only if you turn iCloud Sync on.</p>
+            <h3>On-Device Only Storage</h3>
+            <p>Records (text, photos, videos, names, and more) are stored only on your device and are never sent to developer servers.</p>
           </article>
           <article class="card">
             <div class="card-icon-wrap">
@@ -179,22 +190,57 @@
           </div>
           <div class="card">
             <h3>Data Storage</h3>
-            <p>Records, photos, and videos are stored locally on your device and never sent to developer servers. Synced to your own iCloud only when you turn iCloud Sync on.</p>
+            <p>Records (text, photos, videos, names, and more) are stored only on your device and are never sent to developer servers.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="download-box">
+          <div class="download-head">
+            <img src="../images/icon/icon-256.png" alt="Kaizen Record app icon" class="download-icon" width="64" height="64" loading="lazy">
+            <div>
+              <h2>Start capturing workplace Kaizen easily.</h2>
+              <p>Built for iPhone and iPad. The App Store download link will be available here at launch.</p>
+            </div>
+          </div>
+          <span class="btn btn-soon" aria-disabled="true">Coming soon on the App Store</span>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <ul class="footer-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="support.html">Support</a></li>
-        <li><a href="privacy.html">Privacy Policy</a></li>
-        <li><a href="../index.html" hreflang="ja">日本語</a></li>
-      </ul>
-      <p class="footer-copy">Operator: [Operator Name]</p>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">Kaizen Record</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Language</p>
+          <ul class="footer-links">
+            <li><a href="index.html">English</a></li>
+            <li><a href="../index.html" hreflang="ja">日本語</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">More apps from Furaijin</p>
+          <ul class="footer-links">
+            <li><a href="../../takt-time-count/" target="_blank" rel="noopener noreferrer">Takt Time Count</a></li>
+            <li><a href="../../kanji-name/" target="_blank" rel="noopener noreferrer">Kanji Name</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Furaijin</p>
+      </div>
     </div>
   </footer>
 </body>

@@ -7,7 +7,7 @@
   <meta name="description" content="iPhone・iPad向けアプリ「改善記録」の公式サイト。改善前・改善後の写真や動画、文章で職場の改善を記録・共有できます。">
   <link rel="icon" href="images/icon/favicon.ico">
   <link rel="apple-touch-icon" href="images/icon/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
   <header class="site-header">
@@ -42,8 +42,8 @@
             <li>iOS 17以降・iPhone / iPad</li>
           </ul>
           <div class="hero-actions">
-            <a href="support.html" class="btn btn-primary">サポート・よくある質問</a>
-            <a href="privacy.html" class="btn btn-outline">プライバシーポリシー</a>
+            <span class="btn btn-soon" aria-disabled="true">App Storeで近日公開</span>
+            <a href="support.html" class="btn btn-outline">サポート・よくある質問</a>
           </div>
         </div>
         <div class="hero-visual">
@@ -103,6 +103,17 @@
               <p class="showcase-sub">※PDF左上の見出しは「改善記録のロゴ」「会社名」「自由な文字（20文字まで）」から選べ、文字色は黒・朱色・青・緑に対応。購入しなくてもアプリの機能はすべて使えます。</p>
             </div>
           </div>
+
+          <div class="showcase-row">
+            <div class="showcase-media">
+              <img src="images/screens/ipad-record.jpg" alt="iPadの大画面で改善記録を編集する画面" class="tablet-frame" loading="lazy">
+            </div>
+            <div class="showcase-text">
+              <span class="showcase-num">FEATURE 05</span>
+              <h3 class="showcase-title"><span class="ib">iPadの大画面にも対応、</span><span class="ib">広い画面で快適に記録</span></h3>
+              <p class="showcase-body">iPhoneだけでなくiPadの広い画面でも快適に記録・確認できます。同じApple Accountなら、「広告と印を消す」もiPhone・iPadの両方で使えます。</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -151,8 +162,8 @@
             <div class="card-icon-wrap">
               <img src="images/features/privacy-lock.svg" alt="" class="card-icon" aria-hidden="true">
             </div>
-            <h3>端末内保存＆iCloud同期</h3>
-            <p>データは端末内に保存。iCloud同期をオンにした場合のみ、ご自身のiCloudに同期されます。</p>
+            <h3>端末内だけの安心保存</h3>
+            <p>記録（文章・写真・動画・名前など）は端末の中だけに保存され、開発者のサーバーには送りません。</p>
           </article>
           <article class="card">
             <div class="card-icon-wrap">
@@ -179,22 +190,57 @@
           </div>
           <div class="card">
             <h3>データの保存先</h3>
-            <p>記録・写真・動画は端末内に保存され、開発者のサーバーには送信しません。iCloud同期をオンにした場合のみ、ご自身のiCloudに保存されます。</p>
+            <p>記録（文章・写真・動画・名前など）は、利用者の端末の中だけに保存します。開発者のサーバーには送りません。</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="download-box">
+          <div class="download-head">
+            <img src="images/icon/icon-256.png" alt="改善記録アプリアイコン" class="download-icon" width="64" height="64" loading="lazy">
+            <div>
+              <h2>職場のカイゼンを、今日からかんたんに。</h2>
+              <p>iPhone・iPadですぐに使える「改善記録」。公開後はこちらにApp Storeリンクを設置します。</p>
+            </div>
+          </div>
+          <span class="btn btn-soon" aria-disabled="true">App Storeで近日公開</span>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <ul class="footer-links">
-        <li><a href="index.html">トップ</a></li>
-        <li><a href="support.html">サポート</a></li>
-        <li><a href="privacy.html">プライバシーポリシー</a></li>
-        <li><a href="en/index.html" hreflang="en">English</a></li>
-      </ul>
-      <p class="footer-copy">運営者：○○</p>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">改善記録</p>
+          <ul class="footer-links">
+            <li><a href="index.html">トップ</a></li>
+            <li><a href="support.html">サポート</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">言語 / Language</p>
+          <ul class="footer-links">
+            <li><a href="index.html">日本語</a></li>
+            <li><a href="en/index.html" hreflang="en">English</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">風雷神のほかのアプリ</p>
+          <ul class="footer-links">
+            <li><a href="../takt-time-count/" target="_blank" rel="noopener noreferrer">Takt Time Count</a></li>
+            <li><a href="../kanji-name/" target="_blank" rel="noopener noreferrer">Kanji Name</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 風雷神 Furaijin</p>
+      </div>
     </div>
   </footer>
 </body>
