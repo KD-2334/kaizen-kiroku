@@ -192,3 +192,15 @@ html[lang="ja"] .faq-q {
   .faq-img { width: 100%; }
   .footer-grid { grid-template-columns: 1fr; gap: 24px; }
 }
+
+/* App Store badge & QR */
+.app-store-badge { display: inline-block; line-height: 0; padding: 4px 0; }
+.app-store-badge img { height: 48px; width: auto; display: block; }
+.app-store-badge:hover { opacity: 0.85; text-decoration: none; }
+.download-actions { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
+.store-qr { margin: 0; text-align: center; }
+.store-qr img { width: 120px; height: 120px; display: block; margin: 0 auto 6px; background: #FFFFFF; border-radius: 8px; }
+.store-qr figcaption { font-size: 0.78rem; color: var(--text-muted); max-width: 140px; }
+@media (max-width: 820px) {
+  .store-qr { display: none; }
+}
